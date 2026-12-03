@@ -31,7 +31,15 @@
 
         
 
-        // CODE HERE
+         let count = 0;
+
+const countElement = document.getElementById("count");
+const buttonElement = document.getElementById("button");
+
+buttonElement.addEventListener("click", () => {
+    count++;
+    countElement.innerText = count;
+});
 
 
         /* OPTIONAL PRACTICE: If you want more practice later, create another button that decreases the count by 1. */
